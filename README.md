@@ -178,7 +178,7 @@ void loop()
 }
 
 ## Circuit Connections
-<img width="947" height="840" alt="image" src="https://github.com/user-attachments/assets/35706f1d-ae2e-45c3-825a-e29cf5c96dbe" />
+<img width="1050" height="675" alt="Screenshot 2026-12-09 111612" src="https://github.com/user-attachments/assets/99c6542c-876c-47d0-8d9e-bf588b7ed5a7" />
 
 ### Potentiometer
 
@@ -239,6 +239,7 @@ GND  ---| GND                |
 ---
 
 ## Expected Output
+<img width="1047" height="260" alt="Screenshot 2026-12-09 111506" src="https://github.com/user-attachments/assets/25ffb8f1-0126-43fe-a032-d3aabf9b56c7" />
 
 ### Low Water Level
 
